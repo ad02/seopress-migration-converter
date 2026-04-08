@@ -1,0 +1,195 @@
+{
+  "rank_math": {
+    "sitemap_enabled": {
+      "from": "rank-math-options-sitemap",
+      "from_key": "enabled",
+      "to": "seopress_xml_sitemap_enabled",
+      "type": "boolean",
+      "transform": null
+    },
+    "sitemap_post_types": {
+      "from": "rank-math-options-sitemap",
+      "from_key": "post_types",
+      "to": "seopress_xml_sitemap_post_types",
+      "type": "array",
+      "transform": null
+    },
+    "sitemap_taxonomies": {
+      "from": "rank-math-options-sitemap",
+      "from_key": "taxonomies",
+      "to": "seopress_xml_sitemap_taxonomies",
+      "type": "array",
+      "transform": null
+    },
+    "title_template_homepage": {
+      "from": "rank-math-options-titles",
+      "from_key": "homepage",
+      "to": "seopress_titles_home_title_template",
+      "type": "string",
+      "transform": "translate_template_vars"
+    },
+    "title_template_posts": {
+      "from": "rank-math-options-titles",
+      "from_key": "post",
+      "to": "seopress_titles_post_title_template",
+      "type": "string",
+      "transform": "translate_template_vars"
+    },
+    "title_template_pages": {
+      "from": "rank-math-options-titles",
+      "from_key": "page",
+      "to": "seopress_titles_page_title_template",
+      "type": "string",
+      "transform": "translate_template_vars"
+    },
+    "description_template_homepage": {
+      "from": "rank-math-options-titles",
+      "from_key": "homepage_description",
+      "to": "seopress_titles_home_desc_template",
+      "type": "string",
+      "transform": "translate_template_vars"
+    },
+    "description_template_posts": {
+      "from": "rank-math-options-titles",
+      "from_key": "post_description",
+      "to": "seopress_titles_post_desc_template",
+      "type": "string",
+      "transform": "translate_template_vars"
+    },
+    "description_template_pages": {
+      "from": "rank-math-options-titles",
+      "from_key": "page_description",
+      "to": "seopress_titles_page_desc_template",
+      "type": "string",
+      "transform": "translate_template_vars"
+    },
+    "separator": {
+      "from": "rank-math-options-titles",
+      "from_key": "separator",
+      "to": "seopress_titles_sep",
+      "type": "string",
+      "transform": null
+    },
+    "organization_name": {
+      "from": "rank-math-options-social",
+      "from_key": "organization",
+      "to": "seopress_social_org_name",
+      "type": "string",
+      "transform": null
+    },
+    "organization_url": {
+      "from": "rank-math-options-social",
+      "from_key": "organization_url",
+      "to": "seopress_social_org_url",
+      "type": "url",
+      "transform": "normalize_url"
+    },
+    "social_fb_page": {
+      "from": "rank-math-options-social",
+      "from_key": "facebook_url",
+      "to": "seopress_social_facebook_url",
+      "type": "url",
+      "transform": "normalize_url"
+    },
+    "social_twitter": {
+      "from": "rank-math-options-social",
+      "from_key": "twitter_url",
+      "to": "seopress_social_twitter_url",
+      "type": "url",
+      "transform": "normalize_url"
+    },
+    "breadcrumb_separator": {
+      "from": "rank-math-options-titles",
+      "from_key": "breadcrumb_separator",
+      "to": "seopress_titles_breadcrumb_sep",
+      "type": "string",
+      "transform": null
+    }
+  },
+  "yoast": {
+    "sitemap_enabled": {
+      "from": "wpseo_xml",
+      "from_key": "enablexmlsitemap",
+      "to": "seopress_xml_sitemap_enabled",
+      "type": "boolean",
+      "transform": null
+    },
+    "title_template_homepage": {
+      "from": "wpseo_titles",
+      "from_key": "title-home-wpseo",
+      "to": "seopress_titles_home_title_template",
+      "type": "string",
+      "transform": "translate_template_vars"
+    },
+    "title_template_posts": {
+      "from": "wpseo_titles",
+      "from_key": "title-post",
+      "to": "seopress_titles_post_title_template",
+      "type": "string",
+      "transform": "translate_template_vars"
+    },
+    "title_template_pages": {
+      "from": "wpseo_titles",
+      "from_key": "title-page",
+      "to": "seopress_titles_page_title_template",
+      "type": "string",
+      "transform": "translate_template_vars"
+    },
+    "description_template_homepage": {
+      "from": "wpseo_titles",
+      "from_key": "metadesc-home-wpseo",
+      "to": "seopress_titles_home_desc_template",
+      "type": "string",
+      "transform": "translate_template_vars"
+    },
+    "description_template_posts": {
+      "from": "wpseo_titles",
+      "from_key": "metadesc-post",
+      "to": "seopress_titles_post_desc_template",
+      "type": "string",
+      "transform": "translate_template_vars"
+    },
+    "description_template_pages": {
+      "from": "wpseo_titles",
+      "from_key": "metadesc-page",
+      "to": "seopress_titles_page_desc_template",
+      "type": "string",
+      "transform": "translate_template_vars"
+    },
+    "separator": {
+      "from": "wpseo_titles",
+      "from_key": "separator",
+      "to": "seopress_titles_sep",
+      "type": "string",
+      "transform": null
+    },
+    "organization_name": {
+      "from": "wpseo_social",
+      "from_key": "company_name",
+      "to": "seopress_social_org_name",
+      "type": "string",
+      "transform": null
+    },
+    "organization_url": {
+      "from": "wpseo_social",
+      "from_key": "company_url",
+      "to": "seopress_social_org_url",
+      "type": "url",
+      "transform": "normalize_url"
+    },
+    "social_fb_page": {
+      "from": "wpseo_social",
+      "from_key": "facebook_site",
+      "to": "seopress_social_facebook_url",
+      "type": "url",
+      "transform": "normalize_url"
+    },
+    "social_twitter": {
+      "from": "wpseo_social",
+      "from_key": "twitter_site",
+      "to": "seopress_social_twitter_url",
+      "type": "url",
+      "transform": "normalize_url"
+    }
+  }
+}

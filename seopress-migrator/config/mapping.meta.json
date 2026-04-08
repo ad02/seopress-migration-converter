@@ -1,0 +1,169 @@
+{
+  "rank_math": {
+    "post": {
+      "rank_math_title": {
+        "to": "_seopress_titles_title",
+        "type": "string",
+        "transform": null
+      },
+      "rank_math_description": {
+        "to": "_seopress_titles_desc",
+        "type": "string",
+        "transform": null
+      },
+      "rank_math_canonical": {
+        "to": "_seopress_robots_canonical",
+        "type": "url",
+        "transform": "normalize_url"
+      },
+      "rank_math_robots": {
+        "to": [
+          "_seopress_robots_index",
+          "_seopress_robots_follow",
+          "_seopress_robots_archive",
+          "_seopress_robots_imageindex",
+          "_seopress_robots_snippet"
+        ],
+        "type": "robots_flags",
+        "transform": "parse_rank_math_robots"
+      },
+      "rank_math_facebook_title": {
+        "to": "_seopress_social_fb_title",
+        "type": "string",
+        "transform": null
+      },
+      "rank_math_facebook_description": {
+        "to": "_seopress_social_fb_desc",
+        "type": "string",
+        "transform": null
+      },
+      "rank_math_facebook_image": {
+        "to": "_seopress_social_fb_image_url",
+        "type": "url",
+        "transform": "normalize_url"
+      },
+      "rank_math_twitter_title": {
+        "to": "_seopress_social_twitter_title",
+        "type": "string",
+        "transform": null
+      },
+      "rank_math_twitter_description": {
+        "to": "_seopress_social_twitter_desc",
+        "type": "string",
+        "transform": null
+      },
+      "rank_math_twitter_image": {
+        "to": "_seopress_social_twitter_img",
+        "type": "url",
+        "transform": "normalize_url"
+      }
+    },
+    "term": {
+      "rank_math_title": {
+        "to": "_seopress_titles_title",
+        "type": "string",
+        "transform": null
+      },
+      "rank_math_description": {
+        "to": "_seopress_titles_desc",
+        "type": "string",
+        "transform": null
+      },
+      "rank_math_canonical": {
+        "to": "_seopress_robots_canonical",
+        "type": "url",
+        "transform": "normalize_url"
+      },
+      "rank_math_robots": {
+        "to": [
+          "_seopress_robots_index",
+          "_seopress_robots_follow",
+          "_seopress_robots_archive"
+        ],
+        "type": "robots_flags",
+        "transform": "parse_rank_math_robots"
+      }
+    }
+  },
+  "yoast": {
+    "post": {
+      "_yoast_wpseo_title": {
+        "to": "_seopress_titles_title",
+        "type": "string",
+        "transform": null
+      },
+      "_yoast_wpseo_metadesc": {
+        "to": "_seopress_titles_desc",
+        "type": "string",
+        "transform": null
+      },
+      "_yoast_wpseo_canonical": {
+        "to": "_seopress_robots_canonical",
+        "type": "url",
+        "transform": "normalize_url"
+      },
+      "_yoast_wpseo_meta-robots-noindex": {
+        "to": "_seopress_robots_index",
+        "type": "boolean",
+        "transform": "invert_boolean"
+      },
+      "_yoast_wpseo_meta-robots-nofollow": {
+        "to": "_seopress_robots_follow",
+        "type": "boolean",
+        "transform": "invert_boolean"
+      },
+      "_yoast_wpseo_opengraph-title": {
+        "to": "_seopress_social_fb_title",
+        "type": "string",
+        "transform": null
+      },
+      "_yoast_wpseo_opengraph-description": {
+        "to": "_seopress_social_fb_desc",
+        "type": "string",
+        "transform": null
+      },
+      "_yoast_wpseo_opengraph-image": {
+        "to": "_seopress_social_fb_image_url",
+        "type": "url",
+        "transform": "normalize_url"
+      },
+      "_yoast_wpseo_twitter-title": {
+        "to": "_seopress_social_twitter_title",
+        "type": "string",
+        "transform": null
+      },
+      "_yoast_wpseo_twitter-description": {
+        "to": "_seopress_social_twitter_desc",
+        "type": "string",
+        "transform": null
+      },
+      "_yoast_wpseo_twitter-image": {
+        "to": "_seopress_social_twitter_img",
+        "type": "url",
+        "transform": "normalize_url"
+      }
+    },
+    "term": {
+      "_yoast_wpseo_title": {
+        "to": "_seopress_titles_title",
+        "type": "string",
+        "transform": null
+      },
+      "_yoast_wpseo_metadesc": {
+        "to": "_seopress_titles_desc",
+        "type": "string",
+        "transform": null
+      },
+      "_yoast_wpseo_canonical": {
+        "to": "_seopress_robots_canonical",
+        "type": "url",
+        "transform": "normalize_url"
+      },
+      "_yoast_wpseo_meta-robots-noindex": {
+        "to": "_seopress_robots_index",
+        "type": "boolean",
+        "transform": "invert_boolean"
+      }
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "rank_math_to_seopress": {
+    "%title%": "${post_title}",
+    "%sitename%": "${site_title}",
+    "%sep%": "${separator}",
+    "%page%": "${page_number}",
+    "%category%": "${primary_category}",
+    "%category_name%": "${primary_category}",
+    "%tag%": "${primary_tag}",
+    "%term%": "${primary_term}",
+    "%term_name%": "${primary_term}",
+    "%archive_title%": "${archive_title}",
+    "%author%": "${author_name}",
+    "%author_name%": "${author_name}",
+    "%date%": "${post_date}",
+    "%post_date%": "${post_date}",
+    "%post_modified%": "${post_modified}",
+    "%focus_keyword%": "${focus_keyword}",
+    "%primary_category%": "${primary_category}",
+    "%primary_tag%": "${primary_tag}"
+  },
+  "yoast_to_seopress": {
+    "%%title%%": "${post_title}",
+    "%%sitename%%": "${site_title}",
+    "%%sep%%": "${separator}",
+    "%%page%%": "${page_number}",
+    "%%category%%": "${primary_category}",
+    "%%tag%%": "${primary_tag}",
+    "%%term%%": "${primary_term}",
+    "%%archive_title%%": "${archive_title}",
+    "%%author%%": "${author_name}",
+    "%%date%%": "${post_date}",
+    "%%primary_category%%": "${primary_category}",
+    "%%primary_tag%%": "${primary_tag}",
+    "%%modified%%": "${post_modified}",
+    "%%focuskw%%": "${focus_keyword}",
+    "%%taxonomy_title%%": "${primary_category}"
+  },
+  "seopress_variables": {
+    "${post_title}": {
+      "description": "Post or page title",
+      "example": "My Awesome Post"
+    },
+    "${site_title}": {
+      "description": "Site name",
+      "example": "My Business"
+    },
+    "${separator}": {
+      "description": "Separator character",
+      "example": "-"
+    },
+    "${page_number}": {
+      "description": "Page number (for paginated content)",
+      "example": "2"
+    },
+    "${primary_category}": {
+      "description": "Primary category name",
+      "example": "Uncategorized"
+    },
+    "${primary_tag}": {
+      "description": "Primary tag name",
+      "example": "tutorial"
+    },
+    "${primary_term}": {
+      "description": "Primary term name",
+      "example": "tutorial"
+    },
+    "${archive_title}": {
+      "description": "Archive page title",
+      "example": "Category Archives"
+    },
+    "${author_name}": {
+      "description": "Post author name",
+      "example": "John Doe"
+    },
+    "${post_date}": {
+      "description": "Post publish date",
+      "example": "2024-01-15"
+    },
+    "${post_modified}": {
+      "description": "Post last modified date",
+      "example": "2024-10-29"
+    },
+    "${focus_keyword}": {
+      "description": "Primary focus keyword",
+      "example": "wordpress seo"
+    }
+  }
+}

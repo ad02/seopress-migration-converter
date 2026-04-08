@@ -1,0 +1,56 @@
+{
+  "name": "seopress/migrator",
+  "description": "Professional migration plugin for moving SEO data from Rank Math and Yoast to SEOPress",
+  "type": "wordpress-plugin",
+  "license": "GPL-2.0-or-later",
+  "authors": [
+    {
+      "name": "SEOPress Development Team",
+      "email": "dev@seopress.io"
+    }
+  ],
+  "keywords": [
+    "wordpress",
+    "seopress",
+    "migration",
+    "rank-math",
+    "yoast",
+    "seo"
+  ],
+  "require": {
+    "php": ">=7.4",
+    "composer/installers": "^1.0"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^9.5",
+    "phpunit/php-code-coverage": "^9.2",
+    "phpunit/php-file-iterator": "^3.0",
+    "wp-coding-standards/wpcs": "^2.3",
+    "phpcompatibility/phpcompatibility-wp": "^2.1"
+  },
+  "scripts": {
+    "test": "phpunit",
+    "test:unit": "phpunit --testsuite 'Unit Tests'",
+    "test:integration": "phpunit --testsuite 'Integration Tests'",
+    "test:coverage": "phpunit --coverage-html coverage/",
+    "test:coverage-report": "phpunit --coverage-text",
+    "test:filter": "phpunit --filter",
+    "phpcs": "phpcs --standard=WordPress-Core src/ tests/",
+    "phpcs:fix": "phpcbf --standard=WordPress-Core src/ tests/",
+    "phpstan": "phpstan analyze src/ --level 5"
+  },
+  "autoload": {
+    "psr-4": {
+      "SPM\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "SPM\\Tests\\": "tests/"
+    }
+  },
+  "config": {
+    "process-timeout": 600,
+    "sort-packages": true
+  }
+}

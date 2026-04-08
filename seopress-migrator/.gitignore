@@ -1,0 +1,67 @@
+# Dependencies
+vendor/
+node_modules/
+
+# Environment
+.env
+.env.*
+
+# IDE and editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.project
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Coverage reports
+coverage/
+
+# Composer
+composer.lock
+
+# Build artifacts
+*.zip
+*.tar.gz
+*.phar
+
+# Debug and diagnostic scripts
+analyze-*.php
+check-*.php
+cleanup-*.php
+compare-*.php
+convert-*.php
+create-*.php
+debug-*.php
+diagnose-*.php
+find-*.php
+fix-*.php
+inspect-*.php
+quick-fix-*.php
+register-*.php
+show-*.php
+test-*.php
+trigger-*.php
+verify-*.php
+
+# SQL dumps
+*.sql
+
+# Phase and status documentation (development-only)
+BATCH_IMPORT_*.md
+BUGFIX_*.md
+BUG_FIX_*.md
+FUNCTIONALITY_CHECK_*.md
+QUICK_START_*.md
+README_v*.md
+REDIRECT_FIX_*.md
+REVERTED_TO_*.md
+TEST_FIX_GUIDE.md
